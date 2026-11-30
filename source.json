@@ -1,0 +1,38 @@
+{
+  "name": "WiKtv",
+  "identifier": "olariawik.WiKtv.source",
+  "subtitle": "App privada de uso familiar",
+  "description": "Fuente privada para distribuir la app WiKtv entre familiares autorizados mediante SideStore.",
+  "iconURL": "https://raw.githubusercontent.com/Olariawik/WiKtv-releases/main/icon.png",
+  "website": "https://github.com/Olariawik/WiKtv-releases",
+  "tintColor": "#1DB954",
+  "featuredApps": [
+    "olariawik.WiKtv"
+  ],
+  "apps": [
+    {
+      "name": "WiKtv",
+      "bundleIdentifier": "olariawik.WiKtv",
+      "developerName": "Olariawik",
+      "subtitle": "Reproductor de contenido",
+      "localizedDescription": "WiKtv (uso privado familiar).",
+      "iconURL": "https://raw.githubusercontent.com/Olariawik/WiKtv-releases/main/icon.png",
+      "tintColor": "#1DB954",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-01",
+          "downloadURL": "https://raw.githubusercontent.com/Olariawik/WiKtv-releases/main/WiKtv.ipa",
+          "size": 23611686,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
