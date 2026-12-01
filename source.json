@@ -21,11 +21,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.2",
-          "buildVersion": "5",
-          "date": "2026-12-01T00:01:35Z",
+          "version": "1.0.3",
+          "buildVersion": "6",
+          "date": "2026-12-01T23:04:31Z",
           "downloadURL": "https://raw.githubusercontent.com/Olariawik/WiKtv-releases/main/WiKtv.ipa",
-          "size": 23602819,
+          "size": 23618811,
           "minOSVersion": "15.0"
         }
       ],
