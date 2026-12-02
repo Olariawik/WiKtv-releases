@@ -15,7 +15,7 @@
       "bundleIdentifier": "olariawik.WiKtv",
       "developerName": "Olariawik",
       "subtitle": "Reproductor de contenido",
-      "localizedDescription": "WiKtv (uso privado familiar).",
+      "localizedDescription": "Mejorar la detección de ratings y títulos de episodios",
       "iconURL": "https://raw.githubusercontent.com/Olariawik/WiKtv-releases/main/icon.png",
       "tintColor": "#1DB954",
       "category": "entertainment",
